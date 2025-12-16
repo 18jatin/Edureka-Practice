@@ -1,0 +1,1 @@
+A Dockerfile is a text file that contains instructions for building a Docker image. Think of it as a recipe: it tells Docker exactly how to assemble your application environment, layer by layer, so you can run it consistently anywhere.
